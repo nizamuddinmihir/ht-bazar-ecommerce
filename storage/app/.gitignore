@@ -1,0 +1,4 @@
+*
+!public/
+!stock-migrations/
+!.gitignore

@@ -1,0 +1,20 @@
+{
+    "payment_gateway_setting": "Payment Gateway Setting",
+    "payment_gateway": "Payment Gateway",
+    "sslcommerz": "SSLCommerz ",
+    "Bkash": "Bkash ",
+    "sslcz_store_id": "Sslcz Store ID ",
+    "sslcz_store_password": "Sslcz Store Password ",
+    "enter_sslcz_store_id": " Enter Sslcz Store ID ",
+    "enter_sslcz_store_password": "Enter Sslcz Store Password ",
+    "sslcz_sendbox_mode": "Sslcommerz Sendbox Mode ",
+    "bkash_checkout_app_key": "Bkash Checkout App Key",
+    "bkash_checkout_secret_key": "Bkash Checkout Secret Key",
+    "bkash_checkout_user_name": "Bkash Checkout User Name",
+    "bkash_checkout_password": "Bkash Checkout Password",
+    "bkash_sendbox_mode": "Bkash Sendbox Mode",
+    "enter_bkash_checkout_app_key": "Enter Bkash Checkout App Key",
+    "enter_bkash_checkout_secret_key": "Enter Bkash Checkout Secret Key",
+    "enter_bkash_checkout_user_name": "Enter Bkash Checkout User Name",
+    "enter_bkash_checkout_password": "Enter Bkash Checkout Password"
+}

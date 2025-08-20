@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bootstrap Template</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Fonts -->
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+
+
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<body>
+
+<div class=" container-fluid top-section">
+    <marquee direction="left" scrollamount="5">🏪 নিশ্চিন্ত শপিং অভিজ্ঞতা! 🎊 💎 HT Bazar – বাজেট ফ্রেন্ডলি, প্রিমিয়াম শপিং, এখন হাতের মুঠোয়! 📱✨
+🛍️ HT Bazar – লাখো মানুষের আস্থার অনলাইন বাজার! 💖 – সেরা পণ্য, সেরা দাম, সেরা ডেলিভারি! 🏆✨ ✅ হাতে পেয়েই টাকা দিন! 💵 |</marquee>
+</div>
+
+<!-- Navigation -->
+<header class="navbar-wrapper-main py-3">
+  <div class="container">
+    <div class="ham-menu-wrapper">
+      <div class="ham-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+
+    <div class="navbar-wrapper">
+      <div class="navbar-menu">
+        <!-- Logo Left -->
+        <div class="navbar-brand">
+          <a class="navbar-brand-logo" href="#">
+            <img src="../images/logo.png" alt="Logo">
+          </a>
+        </div>
+
+        <!-- Menu Center -->
+        <div class="navbar-link-wrapper mt-2">
+          <ul class="nav-link-items">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-link-mega-menu-item">
+              <a class="nav-link" href="product.html">Products</a>
+              <div class="nav-link-mega-menu-items">
+                <div class="container">
+                  <div class="mega-menu-wrapper">
+                    <div class="mega-menu-item">
+                      <h5>Category 1</h5>
+                      <ul>
+                        <li class="nav-link-sub-menu-item"><a class="nav-link-sub-menu" href="#">Item 1</a></li>
+                        <li class="nav-link-sub-menu-item"><a class="nav-link-sub-menu" href="#">Item 2</a></li>
+                      </ul>
+                    </div>
+                    <div class="mega-menu-item">
+                      <h5>Category 2</h5>
+                      <ul>
+                        <li class="nav-link-sub-menu-item"><a class="nav-link-sub-menu" href="#">Item 1</a></li>
+                        <li class="nav-link-sub-menu-item"><a class="nav-link-sub-menu" href="#">Item 2</a></li>
+                      </ul>
+                    </div>
+                    <div class="mega-menu-item">
+                      <h5>Category 3</h5>
+                      <ul>
+                        <li class="nav-link-sub-menu-item"><a class="nav-link-sub-menu" href="#">Item 1</a></li>
+                        <li class="nav-link-sub-menu-item"><a class="nav-link-sub-menu" href="#">Item 2</a></li>
+                      </ul>
+                    </div>
+                    <div class="mega-menu-item">
+                      <h5>Category 4</h5>
+                      <ul>
+                        <li class="nav-link-sub-menu-item"><a class="nav-link-sub-menu" href="#">Item A</a></li>
+                        <li class="nav-link-sub-menu-item"><a class="nav-link-sub-menu" href="#">Item B</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li><a class="nav-link" href="best-selling.html">Best Selling</a></li>
+            <li><a class="nav-link" href="about.html">About</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Icons Right -->
+        <div class="navbar-icon-wrapper">
+          <div class="navbar-icon">
+            <i class="fas fa-search"></i>
+          </div>
+          <div class="navbar-icon position-relative">
+            <i class="fas fa-shopping-cart" id="cartBtn"></i>
+            <span class="cart-product-count">3</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!-- Cart Overlay -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- Overlay -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-sidebar-header">
+    <h5>Your Cart</h5>
+    <button class="close-cart" id="closeCartBtn">&times;</button>
+  </div>
+  <div class="text-center mt-5">
+    <h6><strong>Your cart is empty!</strong></h6>
+    <a href="#" class="btn btn-success mt-3">Shop Now</a>
+  </div>
+</div>
+
+
+
+
+
+<div class="breadcrumb container-fluid">
+  <div class="container">
+    <div class="row">
+        <div class="col-md-12 text-center">
+            <h1> Best Selling Products</h1>
+        </div>
+    </div>    
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Product Card Start -->
+<section class="trending-products py-5">
+  <div class="container text-center product-page-container">
+
+
+  <div class="filter-wrapper">
+    <div class="filter-select-input">
+      <span class="result-count">
+        <strong>932</strong> Products
+      </span>
+
+      <label for="sort_by">Sort by:</label>
+
+      <div class="filter-select-field">
+        <select name="sort_by" id="sort_by" class="select_sort">
+          <option value="manual">Featured</option>
+          <option value="best-selling">Best selling</option>
+          <option value="title-ascending" selected>Alphabetically, A-Z</option>
+          <option value="title-descending">Alphabetically, Z-A</option>
+          <option value="price-ascending">Price, low to high</option>
+          <option value="price-descending">Price, high to low</option>
+          <option value="created-ascending">Date, old to new</option>
+          <option value="created-descending">Date, new to old</option>
+        </select>
+        <span class="filter-select-field-icon">
+          <i class="fa-solid fa-angle-down"></i>
+        </span>
+      </div>
+    </div>
+  </div>
+
+    
+    <div class="row g-4">
+      <!-- Product Card Start -->
+      <div class="col-md-3">
+        <div class="product-card-wrapper bg-white rounded-4 shadow-sm overflow-hidden h-100">
+          
+          <!-- Image + Badge + Add to Cart -->
+          <div class="product-image-wrapper position-relative">
+            <!-- Discount Badge -->
+            <span class="badge bg-success position-absolute top-0 start-0 m-2">34% Off</span>
+
+            <!-- Product Image -->
+            <img src="../images/banner-1.jpg" class="img-fluid w-100" alt="Product" />
+
+            <!-- Add to Cart Button -->
+            <div class="add-to-cart-btn text-center">
+              <button class="btn btn-success w-100 fw-semibold">
+                <i class="bi bi-bag me-2"></i> ADD TO CART
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Info -->
+          <div class="product-info-wrapper p-3 text-start">
+            <h6 class="fw-semibold mb-1 text-truncate">Nose Cleaner Sniffing Equip...</h6>
+            <div class="price">
+              <span class="fw-bold text-dark">650.00Tk</span>
+              <del class="text-muted ms-2">990.00Tk</del>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="product-card-wrapper bg-white rounded-4 shadow-sm overflow-hidden h-100">
+          
+          <!-- Image + Badge + Add to Cart -->
+          <div class="product-image-wrapper position-relative">
+            <!-- Discount Badge -->
+            <span class="badge bg-success position-absolute top-0 start-0 m-2">34% Off</span>
+
+            <!-- Product Image -->
+            <img src="../images/banner-1.jpg" class="img-fluid w-100" alt="Product" />
+
+            <!-- Add to Cart Button -->
+            <div class="add-to-cart-btn text-center">
+              <button class="btn btn-success w-100 fw-semibold">
+                <i class="bi bi-bag me-2"></i> ADD TO CART
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Info -->
+          <div class="product-info-wrapper p-3 text-start">
+            <h6 class="fw-semibold mb-1 text-truncate">Nose Cleaner Sniffing Equip...</h6>
+            <div class="price">
+              <span class="fw-bold text-dark">650.00Tk</span>
+              <del class="text-muted ms-2">990.00Tk</del>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="product-card-wrapper bg-white rounded-4 shadow-sm overflow-hidden h-100">
+          
+          <!-- Image + Badge + Add to Cart -->
+          <div class="product-image-wrapper position-relative">
+            <!-- Discount Badge -->
+            <span class="badge bg-success position-absolute top-0 start-0 m-2">34% Off</span>
+
+            <!-- Product Image -->
+            <img src="../images/banner-1.jpg" class="img-fluid w-100" alt="Product" />
+
+            <!-- Add to Cart Button -->
+            <div class="add-to-cart-btn text-center">
+              <button class="btn btn-success w-100 fw-semibold">
+                <i class="bi bi-bag me-2"></i> ADD TO CART
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Info -->
+          <div class="product-info-wrapper p-3 text-start">
+            <h6 class="fw-semibold mb-1 text-truncate">Nose Cleaner Sniffing Equip...</h6>
+            <div class="price">
+              <span class="fw-bold text-dark">650.00Tk</span>
+              <del class="text-muted ms-2">990.00Tk</del>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-3">
+        <div class="product-card-wrapper bg-white rounded-4 shadow-sm overflow-hidden h-100">
+          
+          <!-- Image + Badge + Add to Cart -->
+          <div class="product-image-wrapper position-relative">
+            <!-- Discount Badge -->
+            <span class="badge bg-success position-absolute top-0 start-0 m-2">34% Off</span>
+
+            <!-- Product Image -->
+            <img src="../images/banner-1.jpg" class="img-fluid w-100" alt="Product" />
+
+            <!-- Add to Cart Button -->
+            <div class="add-to-cart-btn text-center">
+              <button class="btn btn-success w-100 fw-semibold">
+                <i class="bi bi-bag me-2"></i> ADD TO CART
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Info -->
+          <div class="product-info-wrapper p-3 text-start">
+            <h6 class="fw-semibold mb-1 text-truncate">Nose Cleaner Sniffing Equip...</h6>
+            <div class="price">
+              <span class="fw-bold text-dark">650.00Tk</span>
+              <del class="text-muted ms-2">990.00Tk</del>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Pagination -->
+<div class="container my-5">
+  <div class="collection-pagination">
+    <a href="#" class="pagination-prev">
+      <svg width="6" height="10" viewBox="0 0 6 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M5.08505 0L5.99498 0.765362L1.68915 4.94749L6 9.24581L5.07876 10L0 4.93855L5.08505 0Z" fill="#212121" />
+      </svg>
+    </a>
+
+    <a href="#" class="active" aria-current="page">1</a>
+    <a href="#">2</a>
+    <a href="#">3</a>
+    <span>…</span>
+    <a href="#">59</a>
+
+    <a href="#" class="pagination-next">
+      <svg width="6" height="10" viewBox="0 0 6 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.914953 10L0.005023 9.23464L4.31085 5.05251L0 0.754185L0.921245 0L6 5.06145L0.914953 10Z" fill="#212121" />
+      </svg>
+    </a>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Footer Section -->
+<footer class="footer bg-black text-white pt-5">
+  <div class="container">
+    <div class="row gy-4 justify-content-between">
+
+      <!-- Logo & Description -->
+      <div class="col-lg-3 col-md-6">
+        <img src="../images/logo.png" alt="HT Bazar" class="mb-3" style="max-width: 150px;">
+        <h6 class="fw-bold">AN ONLINE SHOPPING MALL</h6>
+        <p class="small">All kinds of online items are sold wholesale and retail here</p>
+        <h6 class="mt-4">Get our app</h6>
+        <img src="../images/google_play_badge.avif" alt="Google Play" class="mt-2" style="max-width: 150px;">
+      </div>
+
+      <!-- Categories -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="fw-bold mb-3">Categories</h5>
+        <ul class="list-unstyled small">
+          <li><a href="#" class="text-white text-decoration-none">Best Selling</a></li>
+          <li><a href="#" class="text-white text-decoration-none">New Products</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Home appliance</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Personal care</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Gadget items</a></li>
+        </ul>
+      </div>
+
+      <!-- About Us -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="fw-bold mb-3">About Us</h5>
+        <ul class="list-unstyled small">
+          <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Contact Us</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Shipping policy</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Terms of Service</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Return/Refund policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Us -->
+      <div class="col-lg-4 col-md-6">
+        <h5 class="fw-bold mb-3">Contact Us</h5>
+        <p class="small mb-1"><i class="bi bi-telephone"></i> +8809617-100900</p>
+        <p class="small mb-1"><i class="bi bi-envelope"></i> info@htbazar.com</p>
+        <p class="small mb-1"><i class="bi bi-geo-alt"></i> New Market City Complex, HT Bazar - Lift-4, shop no–26, Dhaka new market 1205, Bangladesh</p>
+
+        <h6 class="mt-4">Follow us:</h6>
+        <div class="d-flex gap-2 mt-2">
+          <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-tiktok"></i></a>
+          <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Payment Logos -->
+    <div class="text-center mt-5">
+      <div class="d-flex flex-wrap justify-content-center gap-2">
+        <img src="../images/ssl.webp" alt="Visa" height="40">
+        <!-- Add more icons as needed -->
+      </div>
+    </div>
+  </div>
+
+
+   <!-- Footer Bottom -->
+    <div class="text-center container-fluid bg-success text-white py-2 mt-4">
+      © 2025 All rights developed and marketed by Digital Dokaan.
+    </div>
+</footer>
+
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  
+
+
+  <!-- Your Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>

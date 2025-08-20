@@ -1,0 +1,9 @@
+{
+    "recaptcha_setting": "Recaptcha Setting",
+    "site_key": "Site Key",
+    "secret_key": "Secret Key",
+    "recaptcha_status": "Recaptcha Status",
+    "enter_site_key": "Enter Site Key",
+    "enter_secret_key": "Enter Secret Key",
+    "enter_recaptcha_status": "Enter Recaptcha Status"
+}

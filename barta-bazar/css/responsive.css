@@ -1,0 +1,10 @@
+@media (max-width: 576px) {
+  .filter-wrapper {
+    justify-content: center;
+  }
+
+  .filter-select-input {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
