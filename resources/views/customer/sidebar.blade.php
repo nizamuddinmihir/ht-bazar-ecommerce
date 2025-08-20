@@ -10,7 +10,7 @@
             <h5 class="mb-0">{{Auth::user()->name}}</h5>
             <p class="mb-0 text-dark-emphasis">{{Auth::user()->phone}}</p>
         </div>
-
+{{-- Menus link start --}}
         <div class="dashboard-navbar rounded-3">
             <div class="dashboard-wraper">
                 <a href="{{ route('dashboard') }}" class="dashboard-nav-item mb-2 d-flex align-items-center gap-3 rounded-2 {{ request()->is('dashboard') ? 'active' : ''}}"> 
